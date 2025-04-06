@@ -20,7 +20,7 @@ This section covers each configurable property of a [world definition](). Each t
 | Ref | Key | Type  | Description | Default |
 |---|---|---|---|---|
 | 1.1 | `DefaultBlockDefinition` | Boolean | <p>Specifies the default [block definition](Block-Definition) to give to blocks that do not have one specified. Leave this empty if you do not wish to apply physics to blocks that do not have a specified [block definition](Block-Definition).</p> <p> This is mainly used when wanting to apply physics to blocks that have been introduced by other mods, which removes the need of you to create individual [block definitions](Block-Definition) for them.</p> | "" |
-| 1.2 | `DefaultBlocksBlacklist` | List\<[BlockIdentifier]()> | A list of block IDs and tags that should not be given default [block definitions](Block-Definition). | ["\<minecraft>"] |
+| 1.2 | `DefaultBlocksBlacklist` | List\<[BlockIdentifier](Block-Identifier)> | A list of block IDs and tags that should not be given default [block definitions](Block-Definition). | ["\<minecraft>"] |
 
 
 > [!IMPORTANT]
