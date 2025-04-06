@@ -2,11 +2,11 @@
 This page explains how to modify and create [block definitions](Block-Definition).
 
 ## Block Definition Properties
-This section covers each of the configurable properties of a [block definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition), split into two categories: physics and chunk analysis. Each table row corresponds to a configurable property, which covers its name/key, data type, a brief description, and its default value when omitted by the user.
+This section covers each of the configurable properties of a [block definition](Block-Definition), split into two categories: physics and chunk analysis. Each table row corresponds to a configurable property, which covers its name/key, data type, a brief description, and its default value when omitted by the user.
 
 | Ref | Key   | Type   | Description | Default |
 |---|---|---|---|---|
-| 1 | `Blocks` | List\<[BlockIdentifier](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Identifiers)>| A list of Minecraft block IDs to assign the [block definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition) to. | [] |
+| 1 | `Blocks` | List\<[BlockIdentifier](Block-Identifiers)>| A list of Minecraft block IDs to assign the [block definition](Block-Definition) to. | [] |
 | 2 | `Physics` | ... | Contains physics-related properties of the block[s], such as mass and ability to support other blocks. |
 | 3 | `ChunkAnalysis` | ... | Contains properties related to how the block[s] should be processed as part of chunk analysis updates.
 
@@ -56,21 +56,21 @@ This section covers each of the configurable properties of a [block definition](
 
 
 ## Creating & Editing Block Definitions
-Realistic Block Physics generates its own default [block definitions](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition) for all Vanilla Minecraft blocks. These definitions can be freely modified and deleted however you please. Additional [block definitions](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition) can also be created beyond the defaults, and reusing existing definitions as templates is the easiest way to do this (it is also helpful for allowing you to easily see each configurable property). 
+Realistic Block Physics generates its own default [block definitions](Block-Definition) for all Vanilla Minecraft blocks. These definitions can be freely modified and deleted however you please. Additional [block definitions](Block-Definition) can also be created beyond the defaults, and reusing existing definitions as templates is the easiest way to do this (it is also helpful for allowing you to easily see each configurable property). 
 
-There is no set limit to the number of [block definitions](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition) that can be created, but each one must be given a unique name within the same scope.
+There is no set limit to the number of [block definitions](Block-Definition) that can be created, but each one must be given a unique name within the same scope.
 
 > [!IMPORTANT]
-> The name of each file (excluding the file extension) ultimately becomes the name of the [block definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition). Whenever the definition needs to be referenced in other parts of the configuration, this is the name that **must** be used.
+> The name of each file (excluding the file extension) ultimately becomes the name of the [block definition](Block-Definition). Whenever the definition needs to be referenced in other parts of the configuration, this is the name that **must** be used.
 
 
 #### Global Block Definitions
-Global block definitions are definitions that are placed directly within the "block_definitions" configuration folder. These [block definitions](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition) will apply to any dimension/[world definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/World-Definition).
+Global block definitions are definitions that are placed directly within the "block_definitions" configuration folder. These [block definitions](Block-Definition) will apply to any dimension/[world definition](World-Definition).
 
-To create a global [block definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition), you must create a new file within your "block_definitions" configuration folder. The file can be named whatever you want, but it must be unique and follow the correct structure/schema.
+To create a global [block definition](Block-Definition), you must create a new file within your "block_definitions" configuration folder. The file can be named whatever you want, but it must be unique and follow the correct structure/schema.
 
 
 #### Local Block Definitions
-Local [block definitions](Block-Definition) are definitions that are local/specific to the dimensions of a particular [world definition](World-Definition). This means that either entirely new [block definitions](Block-Definition) can be created that will only apply to a specific [world definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/World-Definition), or overrides of a global [block definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition) can be created. An override is where a [block definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition) has been created using the name of an existing global definition, therefore causing it to override the values of the matching global definition.
+Local [block definitions](Block-Definition) are definitions that are local/specific to the dimensions of a particular [world definition](World-Definition). This means that either entirely new [block definitions](Block-Definition) can be created that will only apply to a specific [world definition](World-Definition), or overrides of a global [block definition](Block-Definition) can be created. An override is where a [block definition](Block-Definition) has been created using the name of an existing global definition, therefore causing it to override the values of the matching global definition.
 
-To create a local [block definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition), a folder must first be created within the "block_definitions" configuration folder that matches the name of the [world definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/World-Definition) being targeted. Once created, definitions can then be created within this sub-folder as normal.
+To create a local [block definition](Block-Definition), a folder must first be created within the "block_definitions" configuration folder that matches the name of the [world definition](World-Definition) being targeted. Once created, definitions can then be created within this sub-folder as normal.
