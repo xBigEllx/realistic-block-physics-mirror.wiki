@@ -10,9 +10,9 @@ minecraft:stone
 ```
 
 #### Block ID + Metadata
-An extension of a block ID which contains a numeric metadata value. Minecraft `1.12.2` uses metadata values to declare variations of different blocks, such as the different types of stone supported for stone slabs.
+An extension of a block ID which contains a numeric metadata value. Minecraft `1.12.2` uses metadata values to declare variations of different blocks, such as the different types of stone for stone slabs.
 
-**Example:** Targets the single block `minecraft:stone_slab` when it has a metadata value of 5 (
+**Example:** Targets the smooth stone variant (metadata value 5) of the block `minecraft:stone_slab`.
 ```
 minecraft:stone_slab/5
 ```
