@@ -62,5 +62,3 @@ There is no set limit to the number of [world definitions](World-Definition) tha
 
 > [!IMPORTANT]
 > The name of each file (excluding the file extension) ultimately becomes the name of the [world definition](World-Definition). Whenever the definition needs to be referenced in other parts of the configuration, this is the name that **must** be used.
-
-To create a [world definition](World-Definition), you must create a new file within your "world_definitions" configuration folder. 
