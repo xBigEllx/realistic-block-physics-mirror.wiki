@@ -13,7 +13,7 @@ The `realistic` physics engine aims to provide the most "realistic" physics expe
 #### Simple
 The `simple` physics engine is for those who want a more casual experience. Blocks in this physics engine will only fall if they are not connected to anything - the size and complexity of your structures does not matter. The one exception to this is with blocks that have been configured as unable to attach to other blocks, such as sand by default.
 
-> [!NOTE]
+> [!IMPORTANT]
 > Due to the possibility of extremely large structures when using this engine, there is a hard limit on the number of blocks that can be scanned for support. In the event that a scan has ended prematurely due to this, the structure will be deemed as supported. This is why the island in The End does not collapse, despite it not being supported by anything beneath.
 
 #### Legacy
