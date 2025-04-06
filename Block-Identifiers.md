@@ -1,5 +1,5 @@
 ## Summary
-A block identifier is a custom-made syntax for specifying one or more blocks within Realistic Block Physics' configuration files.
+A block identifier is a custom-made data type/syntax for specifying one or more blocks within Realistic Block Physics' configuration files.
 
 ## Syntax
 #### Block ID
