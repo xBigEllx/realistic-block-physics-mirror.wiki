@@ -6,7 +6,7 @@ This section covers each of the configurable properties of a block definition, s
 
 | Ref | Key   | Type   | Description | Default |
 |---|---|---|---|---|
-| 1 | `Blocks` | List\<[BlockIdentifier]()>| A list of Minecraft block IDs to assign the block definition to. | [] |
+| 1 | `Blocks` | List\<[BlockIdentifier](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Identifiers)>| A list of Minecraft block IDs to assign the block definition to. | [] |
 | 2 | `Physics` | ... | Contains physics-related properties of the block[s], such as mass and ability to support other blocks. |
 | 3 | `ChunkAnalysis` | ... | Contains properties related to how the block[s] should be processed as part of chunk analysis updates.
 
