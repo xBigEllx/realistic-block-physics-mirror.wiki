@@ -1,5 +1,5 @@
 ## Summary
-This page explains how to modify and create [block definitions](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition).
+This page explains how to modify and create [block definitions](Block-Definition).
 
 ## Block Definition Properties
 This section covers each of the configurable properties of a [block definition](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Block-Definition), split into two categories: physics and chunk analysis. Each table row corresponds to a configurable property, which covers its name/key, data type, a brief description, and its default value when omitted by the user.
