@@ -33,7 +33,7 @@ This section covers each configurable property of a [world definition](). Each t
 #### [ChunkAnalysis]
 | Ref | Key | Type  | Description | Default |
 |---|---|---|---|---|
-| 3.1 | `Enabled` | Boolean | <p>Whether cave strengthen calculations should accept liquid pockets as stable areas.</p> <p>This setting will be ignored if chunk analysis has been globally disabled via the main configuration file.</p> | true |
+| 3.1 | `Enabled` | Boolean | <p>Whether cave strengthen calculations should accept liquid pockets as stable areas.</p> <p>This setting will be ignored if chunk analysis has been globally disabled via the [main configuration file](https://github.com/xBigEllx/realistic-block-physics-mirror/wiki/Configuration-%E2%80%90-Main-(Common)).</p> | true |
 | 3.2 | `MaxAltitude` | Integer | A factor of additional strengthening to apply to caves. Higher values should result in less cave collapses (unless close to the surface). | 320 |
 | 3.3 | `MinAltitude` | Integer | The minimum altitude that chunk analysis updates will occur on blocks. | -64 |
 
