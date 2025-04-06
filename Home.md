@@ -6,13 +6,13 @@ Each block has been given its own unique physics definition that defines its mas
 
 ## Contents
 ##### Configuration
-* [[Configuration - Overview]]
-* [[Configuration - Main (Common)]]
-* [[Configuration - Block Definition]]
-* [[Configuration - World Definition]]
+* [Configuration - Overview](Configuration-‐-Overview)
+* [Configuration - Main (Common)](Configuration-‐-Main-(Common))
+* [Configuration - Block Definition](Configuration-‐-Block-Definition)
+* [Configuration - World Definition](Configuration-‐-World-Definition)
 
 ##### Index
-* [[Block Definitions]]
-* [[Block Identifiers]]
-* [[Physics Engines]]
-* [[World Definitions]]
+* [Block Definition](Block-Definition)
+* [Block Identifiers](Block-Identifiers)
+* [Physics Engines](Physics-Engines)
+* [World Definition](World-Definition)
