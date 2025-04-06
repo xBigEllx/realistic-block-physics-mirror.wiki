@@ -4,4 +4,4 @@ World definitions are configurable physics definitions that describe the physics
 Click [here]() to see how world definitions can be created and configured.
 
 > [!NOTE]
-> Dimensions can also be automatically assigned a default world definition of your choosing within the [main configuration]().
+> Dimensions can also be automatically assigned a default world definition of your choosing within the [main configuration](Configuration-‐-Main-(Common)).
