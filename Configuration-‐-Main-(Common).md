@@ -30,7 +30,7 @@ This section covers each property of the main configuration file.
 #### Defaults
 | Ref | Key   | Type   | Description | Default |
 |---|---|---|---|---|
-| 3.1 | `DefaultWorldDefinition` | String | Specifies the default world definition to give to dimensions that do not have one assigned. <p>Leave this empty if you do not wish to apply physics to dimensions that do not have a specified world definition.</p> | "" |
+| 3.1 | `DefaultWorldDefinition` | String | Specifies the default [world definition](World-Definition) to give to dimensions that do not have one assigned. <p>Leave this empty if you do not wish to apply physics to dimensions that do not have a specified [world definition](World-Definition).</p> | "" |
 
 
 #### Performance
@@ -53,4 +53,4 @@ This section covers each property of the main configuration file.
 > Diagonal block connections are only currently supported along the edges of a block. Blocks that are solely connected diagonally via its corners/vertices will not be supported.
 
 > [!NOTE]
-> The damage a falling block inflicts upon an entity can be further tweaked beyond the `FallingBlockDamageDampening` value, on a per-block basis, by modifying the `EntityDamageScale` value within a block's block definition.
+> The damage a falling block inflicts upon an entity can be further tweaked beyond the `FallingBlockDamageDampening` value, on a per-block basis, by modifying the `EntityDamageScale` value within a block's [block definition](Block-Definition).
