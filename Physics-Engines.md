@@ -77,7 +77,7 @@ Compatibility
 Determines the level of compatibility between each  physics engine. This is useful to know when changing the physics engine for an existing world, although, this is highly unrecommended.
 </p>
 <p>
-A physics engine with a compatibility level less than or equal to that of the current physics engine means it can cause damage to your world when changing to it. A compatibility level that is higher than that of the current physics engine means that it should be safe to change to.
+A physics engine with a compatibility level less than or equal to that of the current physics engine means it can cause damage to your world when changing to it. A compatibility level that is higher than that of the current physics engine means that it <b><i>should</i></b> be safe to change to.
 </p>
 </details>
 </p>
