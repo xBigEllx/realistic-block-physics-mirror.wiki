@@ -31,7 +31,7 @@ Represents a collection/group of blocks that are related in some way, under a si
 ```
 
 #### Namespaces
-Used to target all the blocks included within a specific namespace, which is a way of grouping all blocks added by either a certain mod, or Vanilla Minecraft (they are the left-hand side of a resource location, separated by the `:` character). Namespaces cover the widest scope for specifying a range of blocks under one identifier.
+Used to target all the blocks included within a specific namespace (an identifier which groups all blocks of either a certain mod, or Vanilla Minecraft together (they are the left-hand side of a resource location, separated by the `:` character). Namespaces cover the widest scope for specifying a range of blocks under one identifier.
 
 **Example:** Targets all blocks added by the Dynamic Trees mod.
 ```
