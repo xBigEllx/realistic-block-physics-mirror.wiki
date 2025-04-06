@@ -5,13 +5,13 @@ Each block has been given its own unique physics definition that defines its mas
 
 
 ## Contents
-##### Configuration
+#### Configuration
 * [Configuration - Overview](Configuration-‐-Overview)
 * [Configuration - Main (Common)](Configuration-‐-Main-(Common))
 * [Configuration - Block Definition](Configuration-‐-Block-Definition)
 * [Configuration - World Definition](Configuration-‐-World-Definition)
 
-##### Index
+#### Index
 * [Block Definition](Block-Definition)
 * [Block Identifiers](Block-Identifiers)
 * [Physics Engines](Physics-Engines)
