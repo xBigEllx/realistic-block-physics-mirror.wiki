@@ -4,4 +4,4 @@ Block definitions are configurable physics definitions that describe the propert
 Click [here]() to see how block definitions can be created and configured.
 
 > [!NOTE]
-> Blocks can also be automatically assigned a default block definition of your choosing within each of your [world definition configurations]().
+> Blocks can also be automatically assigned a default block definition of your choosing within each of your [world definition configurations](Configuration-‐-World-Definition).
