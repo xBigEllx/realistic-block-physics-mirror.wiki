@@ -14,7 +14,7 @@ This section covers each of the configurable properties of a [block definition](
 #### [Physics]
 | Ref | Key | Type | Description | Default |
 |---|---|---|---|---|
-| 2.1 | `BeamStrength` | Decimal | A multiplier of additional strengthening to apply to the block(s) when acting as a beam. A value of '1.0' will allow the block(s) to support an infinite amount of weight above, whereas a value of '0.0' will not apply any additional strengthening. | 0.0 |
+| 2.1 | `BeamStrength` | Decimal | A multiplier of additional strengthening to apply to the block[s] when acting as a beam. A value of '1.0' will allow the block[s] to support an infinite amount of weight above, whereas a value of '0.0' will not apply any additional strengthening. | 0.0 |
 | 2.2 | `BreaksOnFalling` | Boolean | Whether the block[s] should instantly break instead of falling. | false |
 | 2.3 | `CanAttach` | Boolean | Whether the block[s] can attach to the sides of other blocks for support. | true |
 | 2.4 | `CanAttachDiagonally` | Boolean | Whether the block[s] can diagonally attach to other blocks for support. This currently only applies to adjacent diagonal connections (along edges), not on the corners/vertices of blocks. | false |
@@ -25,7 +25,7 @@ This section covers each of the configurable properties of a [block definition](
 | 2.9 | `Mass` | Decimal | The mass of the block[s], in kilograms. | 650.0 |
 | 2.10 | `PlacementSlideModifier` | Decimal | An additional "dice roll" to apply to the base slide chance of the block[s] when being placed by an entity. Setting a value of '1.0' means the slide chance will remain unaffected. | 0.1 |
 | 2.11 | `SlideChance` | Decimal | The chance the block[s] will slide after falling and landing. | 0.5 |
-| 2.12 | `Strength` | Integer | The maximum force the block(s) can withstand before being broken. | 8500 |
+| 2.12 | `Strength` | Integer | The maximum force the block[s] can withstand before being broken. | 8500 |
 | 2.13 | `SupportStrength` | Integer | The maximum weight (in newtons) the block[s] can provide support to other blocks, both horizontally and vertically. This is the primary value which determines how well the block[s] can support other blocks. | 3000 | 
 
 > [!WARNING]
