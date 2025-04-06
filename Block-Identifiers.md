@@ -23,7 +23,7 @@ minecraft:stone_slab/5
 
 
 #### Tags
-Represents a collection/group of blocks that are related in some way under a single identifier. There are several Vanilla tags that are available to use, such as `minecraft:beds`, but other mods may also introduce tags you can use.
+Represents a collection/group of blocks that are related in some way, under a single identifier. There are several Vanilla tags that are available to use, such as `minecraft:beds`, but other mods may also introduce additional tags you can use for their blocks.
 
 **Example:** Targets all beds within the game (assuming those introduced by any mods have also been assigned this tag).
 ```
