@@ -27,7 +27,7 @@ This section covers each configurable property of a [world definition](). Each t
 > Setting `DefaultBlockDefinition` to a [block definition](Block-Definition) that contains blacklisted blocks will only apply physics to the blocks that aren't blacklisted.
 
 > [!WARNING]
-> Take care when removing the default entry of  `DefaultBlocksBlacklist` when a value for `DefaultBlockDefinition` has been specified, as this will cause Bedrock to receive physics, likely causing damage to your world.
+> Take care when removing the default entry of  `DefaultBlocksBlacklist` when a value for `DefaultBlockDefinition` has been specified, as this will cause Bedrock and other unintended Vanilla blocks to receive physics, likely causing damage to your world.
 
 
 #### [ChunkAnalysis]
